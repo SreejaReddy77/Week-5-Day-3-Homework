@@ -1,497 +1,615 @@
 /* =========================
    General
-   ========================= */
+========================= */
 
 * {
-    box-sizing: border-box;
+  box-sizing: border-box;
 }
 
 body {
-    margin: 0;
-    color: #333;
-    font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  color: #333;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
 header {
-    width: 100%;
-    min-height: 400px;
-    padding-top: 3em;
-    background-position: center top !important;
+  width: 100%;
+  min-height: 400px;
+  padding-top: 3em;
+  background-position: center top !important;
+  background-size: cover !important;
 }
 
 
 /* =========================
    Page Header Images
-   ========================= */
+========================= */
 
 #home header {
-    background: no-repeat lightgrey url("images/cliff_ocean.png");
-    background-size: 1500px;
+  background: no-repeat lightgrey url("images/cliff_ocean.png");
 }
 
 #cliffs header {
-    background: no-repeat lightgrey url("images/cliff_rock.jpg");
-    background-size: 1500px;
+  background: no-repeat lightgrey url("images/cliff_rock.jpg");
 }
 
 #activities header {
-    background: no-repeat lightgrey url("images/runfly.jpg");
-    background-size: 1500px;
+  background: no-repeat lightgrey url("images/runfly.jpg");
 }
 
 #contact header {
-    background: no-repeat lightgrey url("images/cliff_rock.jpg");
-    background-size: 1500px;
+  background: no-repeat lightgrey url("images/cliff_rock.jpg");
 }
 
 
 /* =========================
    Header and Navigation
-   ========================= */
+========================= */
 
 .main-header {
-    width: 700px;
-    height: 100px;
-    margin: 2em auto 0 auto;
-    background-color: rgba(255, 255, 255, 0.8);
+  width: 700px;
+  height: 100px;
+  margin: 2em auto 0;
+  background-color: rgba(255, 255, 255, 0.8);
 }
 
 .logo {
-    float: left;
-    width: 100px;
-    height: 100px;
+  float: left;
+  width: 100px;
+  height: 100px;
 }
 
 .logo img {
-    display: block;
-    width: 100px;
-    height: 100px;
-    object-fit: contain;
+  display: block;
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
 }
 
 .main-menu {
-    margin-left: 227px;
-    font-weight: 400;
+  margin-left: 227px;
+  font-weight: 400;
 }
 
 .main-menu ul {
-    margin: 0;
-    padding: 0;
-    list-style-type: none;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
 .main-menu ul li {
-    float: left;
-    display: inline-block;
-    height: 100px;
-    padding: 0 25px;
-    border-left: 1px solid rgba(202, 204, 202, 0.6);
-    line-height: 100px;
-    list-style-type: none;
-    text-transform: uppercase;
-    font-size: 14px;
+  float: left;
+  display: inline-block;
+  height: 100px;
+  padding: 0 25px;
+  border-left: 1px solid rgba(202, 204, 202, 0.6);
+  line-height: 100px;
+  text-transform: uppercase;
+  font-size: 14px;
 }
 
 .main-menu ul li a {
-    color: #888;
-    text-decoration: none;
+  color: #888;
+  text-decoration: none;
 }
 
 .main-menu ul li a:hover {
-    color: #9ed034;
+  color: #9ed034;
 }
 
 .main-menu ul li.active {
-    border: none;
-    background-color: #9ed034;
+  border: none;
+  background-color: #9ed034;
 }
 
 .main-menu ul li.active a {
-    color: #fff;
+  color: #fff;
 }
 
 
 /* =========================
    Main Content
-   ========================= */
+========================= */
 
 main {
-    width: 1200px;
-    min-height: 280px;
-    margin: 0 auto;
-    padding: 2em 0;
+  width: 1200px;
+  min-height: 280px;
+  margin: 0 auto;
+  padding: 2em 0;
 }
 
 main h1 {
-    color: #9ed034;
-    font-size: 2em;
+  color: #9ed034;
+  font-size: 2em;
 }
 
 main h2 {
-    font-size: 1.3em;
+  font-size: 1.3em;
 }
 
 main p {
-    font-size: 14px;
-    line-height: 1.6;
+  font-size: 14px;
+  line-height: 1.6;
 }
 
 
 /* =========================
    Home Digital Clock
-   ========================= */
+========================= */
 
 #timeofday {
-    margin-bottom: 1.5em;
-    padding: 20px;
-    color: #3a3a3a;
-    font-size: 2em;
-    font-weight: bold;
-    text-align: center;
-
-    background: linear-gradient(
-        0deg,
-        rgba(251, 215, 139, 1) 0%,
-        rgba(118, 213, 245, 1) 100%
-    );
+  margin-bottom: 1.5em;
+  padding: 20px;
+  color: #3a3a3a;
+  font-size: 2em;
+  font-weight: bold;
+  text-align: center;
+  background: linear-gradient(
+    0deg,
+    rgba(251, 215, 139, 1) 0%,
+    rgba(118, 213, 245, 1) 100%
+  );
 }
 
 #timeofday .ampm {
-    color: #125688;
+  color: #125688;
 }
 
 
 /* =========================
    Cliffs Page
-   ========================= */
+========================= */
 
 .cliffs {
-    width: 100%;
-    margin: 40px auto 0;
-    text-align: center;
+  width: 100%;
+  margin: 40px auto 0;
+  text-align: center;
 }
 
 .cliffs .cliff {
-    display: inline-block;
-    width: 45%;
-    margin: 15px;
-    vertical-align: top;
-    background-color: #fff;
+  display: inline-block;
+  width: 45%;
+  margin: 15px;
+  vertical-align: top;
+  background-color: #fff;
 }
 
 .cliffs .cliff-title {
-    padding: 15px;
-    color: #fff;
-    font-size: 18px;
-    font-weight: bold;
-    background-color: #852b1b;
+  padding: 15px;
+  color: #fff;
+  font-size: 18px;
+  font-weight: bold;
+  background-color: #852b1b;
 }
 
 .cliffs .cliff img {
-    display: block;
-    width: 100%;
-    height: 300px;
-    object-fit: cover;
+  display: block;
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
 }
 
 
 /* =========================
    Activities Page
-   ========================= */
+========================= */
 
-.table-wrap {
-    overflow-x: auto;
+#activities .table-wrap {
+  width: 100%;
+  margin-top: 25px;
+  overflow-x: auto;
 }
 
-table {
-    width: 1000px;
-    margin: 4em auto 0;
-    border-collapse: collapse;
+#activities table {
+  width: 1000px;
+  margin: 4em auto 0;
+  border-collapse: collapse;
+  background-color: #fff;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
 }
 
-caption {
-    height: 40px;
-    padding-top: 0.4em;
-    color: #fff;
-    font-size: 1.3em;
-    font-weight: bold;
-    background-color: #852b1b;
+#activities table caption {
+  padding: 12px;
+  color: #fff;
+  background-color: #852b1b;
+  font-size: 1.3em;
+  font-weight: bold;
+  text-align: center;
 }
 
-thead {
-    background-color: #bde1ff;
+#activities table thead {
+  background-color: #bde1ff;
 }
 
-tbody {
-    text-align: center;
-    background-color: #eeffe6;
+#activities table thead th {
+  width: 225px;
+  height: 75px;
+  padding: 12px 10px;
+  color: #333;
+  background-color: #bde1ff;
+  border: 1px solid #852b1b;
+  text-align: center;
+  vertical-align: middle;
 }
 
-th,
-td {
-    width: 225px;
-    height: 75px;
-    vertical-align: middle;
-    border: 1px solid #852b1b;
+#activities table thead th:first-child {
+  width: 125px;
+  height: 50px;
+  color: #fff;
+  background-color: #4977d1;
 }
 
-th:first-child {
-    width: 125px;
-    height: 50px;
-    color: #fff;
-    background-color: #4977d1;
+#activities table tbody {
+  text-align: center;
+  background-color: #eeffe6;
 }
 
-td:first-child {
-    font-weight: bold;
-    background-color: #bde1ff;
+#activities table tbody th {
+  width: 125px;
+  height: 75px;
+  padding: 12px 10px;
+  color: #333;
+  background-color: #bde1ff;
+  border: 1px solid #852b1b;
+  font-weight: bold;
+  text-align: center;
+  vertical-align: middle;
+}
+
+#activities table tbody td {
+  width: 225px;
+  height: 75px;
+  padding: 12px 10px;
+  border: 1px solid #852b1b;
+  text-align: center;
+  vertical-align: middle;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+
+/* Available activity cells */
+
+#activities table tbody td.selectable-activity {
+  cursor: pointer;
+}
+
+#activities table tbody td.selectable-activity:hover {
+  background-color: #dff3d4;
+}
+
+
+/* Selected activity cell */
+
+#activities table tbody td.tdhighlight {
+  color: #fff;
+  background-color: #9acd32;
+  font-weight: bold;
+}
+
+
+/* Not Available cells */
+
+#activities table tbody td.not-available {
+  color: #777;
+  background-color: #e5e5e5;
+  cursor: not-allowed;
+}
+
+
+/* =========================
+   Selected Activities Box
+========================= */
+
+#displaySelected {
+  display: none;
+  width: 1000px;
+  margin-right: auto;
+  margin-left: auto;
+  padding: 20px;
+  border: 2px solid #852b1b;
+  border-radius: 6px;
+  background-color: #f8f8f8;
+}
+
+#displaySelected.show-selected {
+  display: block;
+  margin-top: 25px;
+}
+
+#result {
+  margin-bottom: 20px;
+}
+
+#result h2 {
+  margin: 0 0 15px;
+  color: #852b1b;
+  font-size: 1.4rem;
+}
+
+#selectedActivities p {
+  margin: 8px 0;
+  padding: 10px 12px;
+  border-left: 5px solid #852b1b;
+  background-color: #fff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+}
+
+
+/* =========================
+   Email Information Area
+========================= */
+
+#sendinfo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-top: 18px;
+  border-top: 1px solid #ccc;
+}
+
+#sendinfo label {
+  font-weight: bold;
+}
+
+#sendinfo input[type="email"] {
+  flex: 1;
+  min-width: 180px;
+  padding: 10px 12px;
+  border: 1px solid #999;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+#sendinfo input[type="email"]:focus {
+  border-color: #852b1b;
+  outline: 2px solid rgba(133, 43, 27, 0.2);
+}
+
+#getInfo {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 4px;
+  color: #fff;
+  background-color: #852b1b;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+#getInfo:hover {
+  background-color: #612015;
+}
+
+#getInfo:focus {
+  outline: 3px solid rgba(133, 43, 27, 0.3);
+  outline-offset: 2px;
 }
 
 
 /* =========================
    Contact Page
-   ========================= */
+========================= */
 
 .contactinfo {
-    margin: 20px 0;
+  margin: 20px 0;
 }
 
 .contactinfo span {
-    display: block;
+  display: block;
 }
 
 .contactinfo span:first-child {
-    color: #4977d1;
-    font-weight: bold;
+  color: #4977d1;
+  font-weight: bold;
 }
 
 .contactinfo .phone,
 .contactinfo .email {
-    margin-bottom: 10px;
+  margin-bottom: 10px;
 }
 
 form fieldset {
-    padding: 20px;
-    border: 1px solid #9ed034;
+  padding: 20px;
+  border: 1px solid #9ed034;
 }
 
 form legend {
-    color: #4977d1;
-    font-size: 14px;
-    font-weight: bold;
-    text-transform: uppercase;
+  color: #4977d1;
+  font-size: 14px;
+  font-weight: bold;
+  text-transform: uppercase;
 }
 
 form .textbox label {
-    display: block;
-    margin-top: 10px;
-    font-weight: bold;
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
 }
 
 form .textbox input {
-    display: block;
-    width: 500px;
-    height: 25px;
+  display: block;
+  width: 500px;
+  height: 25px;
 }
 
 form .radios,
 form .selectmenu,
 form .commentbox {
-    margin-top: 20px;
+  margin-top: 20px;
 }
 
 form .radios > label:first-child,
 form .selectmenu label,
 form .commentbox label {
-    font-weight: bold;
+  font-weight: bold;
 }
 
 form .commentbox label {
-    display: block;
+  display: block;
 }
 
 form .commentbox textarea {
-    width: 500px;
-    height: 150px;
-    resize: none;
+  width: 500px;
+  height: 150px;
+  resize: none;
 }
 
 
 /* =========================
    Random Code
-   ========================= */
+========================= */
 
 form .randomcode {
-    margin-top: 20px;
+  margin-top: 20px;
 }
 
 form .randomcode label {
-    display: block;
-    margin-bottom: 8px;
-    font-weight: bold;
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
 }
 
 form .randomcode input {
-    width: 250px;
-    height: 30px;
+  width: 250px;
+  height: 30px;
 }
 
 #codes {
-    display: inline-block;
-    margin-left: 10px;
-    padding: 7px 15px;
-    font-weight: bold;
-    letter-spacing: 3px;
-    background-color: #eee;
+  display: inline-block;
+  margin-left: 10px;
+  padding: 7px 15px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  background-color: #eee;
 }
 
 
 /* =========================
    Submit Button
-   ========================= */
+========================= */
 
 form .button {
-    width: 500px;
-    margin-top: 20px;
-    text-align: right;
+  width: 500px;
+  margin-top: 20px;
+  text-align: right;
 }
 
 form .button input {
-    width: 130px;
-    height: 35px;
-    color: #333;
-    font-weight: bold;
-
-    /*
-       Week 4 assignment requirement:
-       submit button background color is commented out
-    */
-    /* background-color: #4977d1; */
-
-    border: 0;
-    cursor: pointer;
+  width: 130px;
+  height: 35px;
+  color: #333;
+  font-weight: bold;
+  border: 0;
+  cursor: pointer;
 }
 
 form .button input:hover:not(:disabled) {
-    color: #fff;
-    background-color: #9ed034;
+  color: #fff;
+  background-color: #9ed034;
 }
 
 form .button input:disabled {
-    cursor: not-allowed;
+  cursor: not-allowed;
 }
 
 
 /* =========================
    Partners
-   ========================= */
+========================= */
 
 .partners {
-    width: 100%;
-    padding: 30px 0;
-    background-color: #4288c3;
+  width: 100%;
+  padding: 30px 0;
+  background-color: #4288c3;
 }
 
 .partners ul {
-    width: 1200px;
-    margin: 0 auto;
-    padding: 2em 0;
-    text-align: center;
-    list-style-type: none;
+  width: 1200px;
+  margin: 0 auto;
+  padding: 2em 0;
+  text-align: center;
+  list-style: none;
 }
 
 .partners .partner {
-    display: inline-block;
-    margin: 0 0.75em;
-    padding: 1.3em 1.5em;
-    border-radius: 50%;
-    background-color: #fff;
-    list-style-type: none;
+  display: inline-block;
+  margin: 0 0.75em;
+  padding: 1.3em 1.5em;
+  border-radius: 50%;
+  background-color: #fff;
 }
 
 .partners .partner img {
-    width: 90px;
-    height: 90px;
-    object-fit: contain;
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
 }
 
 
 /* =========================
    Footer
-   ========================= */
+========================= */
 
 footer {
-    width: 100%;
-    min-height: 155px;
-    padding-bottom: 1em;
-    background-color: #ecfab8;
+  width: 100%;
+  min-height: 155px;
+  padding-bottom: 1em;
+  background-color: #ecfab8;
 }
 
 footer #nondisclaimer {
-    min-height: 110px;
-    overflow: hidden;
+  min-height: 110px;
+  overflow: hidden;
 }
 
 footer #nondisclaimer .copy {
-    float: left;
-    padding: 3.5em 3.5em 3.5em 13em;
-    color: #333;
-    font-size: 0.9em;
+  float: left;
+  padding: 3.5em 3.5em 3.5em 13em;
+  color: #333;
+  font-size: 0.9em;
 }
 
 footer #nondisclaimer .social {
-    float: right;
-    margin-right: 9.25em;
-    padding: 2.5em;
+  float: right;
+  margin-right: 9.25em;
+  padding: 2.5em;
 }
 
 
 /* =========================
    Font Awesome Social Icons
-   ========================= */
+========================= */
 
 footer #nondisclaimer .social .fa {
-    display: inline-block;
-    width: 45px;
-    height: 45px;
-    margin: 0 4px;
-    padding: 15px;
-    border-radius: 50%;
-    color: #fff;
-    text-align: center;
-    text-decoration: none;
-    font-size: 15px;
-    line-height: 15px;
+  display: inline-block;
+  width: 45px;
+  height: 45px;
+  margin: 0 4px;
+  padding: 15px;
+  border-radius: 50%;
+  color: #fff;
+  text-align: center;
+  text-decoration: none;
+  font-size: 15px;
+  line-height: 15px;
 }
 
 footer #nondisclaimer .social .fa:hover {
-    opacity: 0.7;
+  opacity: 0.7;
 }
 
 footer #nondisclaimer .social .fa-facebook {
-    background-color: #3b5998;
+  background-color: #3b5998;
 }
 
 footer #nondisclaimer .social .fa-instagram {
-    background-color: #125688;
+  background-color: #125688;
 }
 
 footer #nondisclaimer .social .fa-twitter {
-    background-color: #55acee;
-}
-/* Available activity cells */
-#activities td.selectable-activity {
-  cursor: pointer;
+  background-color: #55acee;
 }
 
-/* Selected activity cell */
-#activities td.selected-activity {
-  background-color: #9acd32;
-  color: #fff;
-  font-weight: bold;
-}
-
-/* Not Available cells cannot be selected */
-#activities td.not-available {
-  cursor: default;
-}
